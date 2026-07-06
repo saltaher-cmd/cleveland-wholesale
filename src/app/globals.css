@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply font-sans antialiased;
+    background-color: #080808;
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 font-bold transition-all duration-200 text-sm tracking-widest uppercase;
+    background-color: #D71920;
+    color: #ffffff;
+  }
+  .btn-primary:hover {
+    background-color: #E8333A;
+    transform: translateY(-1px);
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 font-bold transition-all duration-200 text-sm tracking-widest uppercase;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #ffffff;
+  }
+  .btn-secondary:hover {
+    border-color: rgba(255,255,255,0.6);
+    background-color: rgba(255,255,255,0.05);
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 font-bold transition-all duration-200 text-sm tracking-widest uppercase;
+    color: rgba(255,255,255,0.5);
+  }
+  .btn-ghost:hover {
+    color: #ffffff;
+  }
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .section-label {
+    @apply text-xs font-bold tracking-widest uppercase mb-3 block;
+    color: #D71920;
+    letter-spacing: 0.3em;
+    font-size: 11px;
+  }
+  .section-title {
+    @apply font-black text-white tracking-tight leading-tight;
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+  .section-sub {
+    @apply text-lg leading-relaxed mt-4;
+    color: rgba(255,255,255,0.45);
+  }
+  .red-line {
+    display: block;
+    width: 3rem;
+    height: 2px;
+    background-color: #D71920;
+    margin-bottom: 1.5rem;
+  }
+}
+
+@layer utilities {
+  .dot-grid {
+    background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .line-grid {
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .red-grid {
+    background-image:
+      linear-gradient(rgba(215,25,32,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(215,25,32,0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .glow-red {
+    box-shadow: 0 0 40px rgba(215,25,32,0.2), 0 0 80px rgba(215,25,32,0.08);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0F0F0F; }
+::-webkit-scrollbar-thumb { background: #D71920; }
